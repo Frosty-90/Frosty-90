@@ -1,31 +1,28 @@
-<p align="center">
-  <img src="assets/space-banner.svg" width="100%" alt="Hi, I'm Shreesha">
-</p>
+<a href="https://frosty-90.github.io">
+  <img src="assets/banner.svg" width="100%" alt="Shreesha: compilers, machine learning, mathematics. Explore my universe.">
+</a>
+
+<br>
+
+I'm learning how compilers work, starting with **LLVM**, alongside **machine learning**, **mathematics** and the **web**. My site is a trip outward through the universe, from a stellar nursery to a black hole, with my work along the way. Every photo is a real telescope image; the 3D scenes are simulations you can play with.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=620&lines=Learning+compilers+with+LLVM;Machine+learning+%2B+mathematics;Building+things+for+the+web;Aiming+for+GSoC+2027" alt="Typing intro">
+  <a href="https://frosty-90.github.io/#nebula"><img src="assets/card-1.svg" width="49%" alt="Chapter I: Nebula. Where stars are born."></a>
+  <a href="https://frosty-90.github.io/#galaxy"><img src="assets/card-2.svg" width="49%" alt="Chapter II: Galaxy. Billions of suns."></a>
+  <a href="https://frosty-90.github.io/#black-hole"><img src="assets/card-3.svg" width="49%" alt="Chapter III: Black hole. The point of no return."></a>
+  <a href="https://frosty-90.github.io/#deep-field"><img src="assets/card-4.svg" width="49%" alt="Chapter IV: Deep field. Looking back in time."></a>
 </p>
 
----
+### Currently orbiting
 
-### 🛰️ Mission log
+Learning **LLVM & compiler internals**, **modern C++** and **linear algebra & ML basics**, on the way to **Google Summer of Code 2027**.
 
-- 🔭 Getting into **LLVM**: learning how compilers turn code into machine instructions
-- 🧠 Interested in **machine learning** and the **mathematics** behind it
-- 🌐 Building projects with **TypeScript, Python and the web**
-- 🎯 Goal: contribute to open source and get into **Google Summer of Code 2027**
-- 📍 Bangalore, India
+### Built with
 
-### 🪐 Tech constellation
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,ts,js,java,html,css,git,linux,vscode&theme=dark" alt="Tech stack">
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,ts,js,java,react,docker,git,linux&theme=dark" alt="C++, C, Python, TypeScript, JavaScript, Java, React, Docker, Git, Linux">
 </p>
 
-### 🚀 Currently orbiting
+<br>
 
-Learning **LLVM & compiler internals**, **modern C++** and **linear algebra & ML basics**.
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D1A,100:6D28D9&height=110&section=footer" width="100%" alt="">
-</p>
+<img src="assets/strip.svg" width="100%" alt="Webb's First Deep Field. Images: NASA, ESA, CSA, STScI, EHT Collaboration.">

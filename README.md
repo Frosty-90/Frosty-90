@@ -24,11 +24,7 @@
 
 ### 🚀 Currently orbiting
 
-| Learning | Building |
-| --- | --- |
-| LLVM & compiler internals | Kaleidoscope: a toy language that compiles with LLVM |
-| Modern C++ | An LLVM pass that counts instructions per function |
-| Linear algebra & ML basics | My first LLVM pull request |
+Learning **LLVM & compiler internals**, **modern C++** and **linear algebra & ML basics**.
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D1A,100:6D28D9&height=110&section=footer" width="100%" alt="">

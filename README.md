@@ -22,12 +22,6 @@
   <img src="https://skillicons.dev/icons?i=cpp,c,python,ts,js,java,html,css,git,linux,vscode&theme=dark" alt="Tech stack">
 </p>
 
-### 📡 Telemetry
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Frosty-90&theme=tokyonight&hide_border=true&background=0B0D1A&ring=A78BFA&fire=C4B5FD&hide_current_streak=true&hide_longest_streak=true" alt="Contribution streak">
-</p>
-
 ### 🚀 Currently orbiting
 
 | Learning | Building |

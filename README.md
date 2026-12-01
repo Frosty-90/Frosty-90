@@ -1,28 +1,31 @@
 <a href="https://frosty-90.github.io">
-  <img src="assets/banner.svg" width="100%" alt="Shreesha: compilers, machine learning, mathematics. Explore my universe.">
+  <img src="assets/banner.svg" width="100%" alt="Shreesha: backend, DevOps, distributed systems. See my work.">
 </a>
 
 <br>
 
-I'm learning how compilers work, starting with **LLVM**, alongside **machine learning**, **mathematics** and the **web**. My site is a trip outward through the universe, from a stellar nursery to a black hole, with my work along the way. Every photo is a real telescope image; the 3D scenes are simulations you can play with.
+I'm a third-year BSc student at **BITS Pilani**. I build systems that hold up when everyone shows up at once. **[Fly through my portfolio →](https://frosty-90.github.io)**
 
-<p align="center">
-  <a href="https://frosty-90.github.io/#nebula"><img src="assets/card-1.svg" width="49%" alt="Chapter I: Nebula. Where stars are born."></a>
-  <a href="https://frosty-90.github.io/#galaxy"><img src="assets/card-2.svg" width="49%" alt="Chapter II: Galaxy. Billions of suns."></a>
-  <a href="https://frosty-90.github.io/#black-hole"><img src="assets/card-3.svg" width="49%" alt="Chapter III: Black hole. The point of no return."></a>
-  <a href="https://frosty-90.github.io/#deep-field"><img src="assets/card-4.svg" width="49%" alt="Chapter IV: Deep field. Looking back in time."></a>
-</p>
+### TicketRush
 
-### Currently orbiting
+A high-concurrency ticketing platform in the spirit of BookMyShow and Ticketmaster, engineered for the moment a sale opens and traffic jumps 100×. It tackles double booking (row locks, optimistic versioning, Redis seat holds), double charging (idempotency keys), flash-sale spikes (virtual waiting room, rate limiting, autoscaling) and payments that fail halfway (sagas over Kafka with a transactional outbox).
 
-Learning **LLVM & compiler internals**, **modern C++** and **linear algebra & ML basics**, on the way to **Google Summer of Code 2027**.
+`Node.js` `TypeScript` `PostgreSQL` `Redis` `Kafka` `React` `WebSockets` `Docker` `Kubernetes` `Helm` `Terraform` `AWS` `GitHub Actions` `Prometheus` `Grafana` `k6`
 
-### Built with
+### What I'm strong at
+
+**DevOps & cloud** (CI/CD, Docker, Kubernetes on EKS, Helm, ArgoCD) · **MERN** · **Java & Spring** with low-level design · **Python** · **GenAI**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,ts,js,java,react,docker,git,linux&theme=dark" alt="C++, C, Python, TypeScript, JavaScript, Java, React, Docker, Git, Linux">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,mongodb,express,react,nodejs,ts,java,spring,python&theme=dark" alt="Docker, Kubernetes, AWS, GitHub Actions, MongoDB, Express, React, Node.js, TypeScript, Java, Spring, Python">
 </p>
+
+### The pull
+
+Compilers (learning LLVM, aiming for Google Summer of Code 2027), machine learning, and the mathematics underneath both.
+
+**[Email](mailto:shreeshas92006@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/m-shreesha-06b817318/)** · **[Portfolio](https://frosty-90.github.io)**
 
 <br>
 
-<img src="assets/strip.svg" width="100%" alt="Webb's First Deep Field. Images: NASA, ESA, CSA, STScI, EHT Collaboration.">
+<img src="assets/strip.svg" width="100%" alt="Webb's First Deep Field. Image: NASA, ESA, CSA, STScI.">
